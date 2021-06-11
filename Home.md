@@ -1,4 +1,5 @@
 # Добро пожаловать в wiki CLEAR.bat!
+![](https://raw.githubusercontent.com/ru2mix/CLEAR.bat/main/IMG/clear_cofee.png)
 **История создания:**
 Изначально писался bat скрипт для очистки фронта при багах iikoCard5, с возможностью очистки windows. 
 
