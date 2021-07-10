@@ -17,7 +17,7 @@
 [Скрипты Windows](https://github.com/ru2mix/CLEAR.bat/wiki/3.0_Windows)
 
 
-[Другое](https://github.com/ru2mix/CLEAR.bat/wiki/4.0_%D0%94%D1%80%D1%83%D0%B3%D0%BE%D0%B5)
+[BackOfficeTools](https://github.com/ru2mix/CLEAR.bat/wiki/4.0_%D0%94%D1%80%D1%83%D0%B3%D0%BE%D0%B5)
 
 [ - Проверка версии сервера](https://github.com/ru2mix/CLEAR.bat/wiki/4.1_%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8)
 
